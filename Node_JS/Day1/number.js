@@ -1,15 +1,10 @@
-function checkEvenOdd(number) {
+export const Evenodd = (number ) => {
 
-    if (number % 2 === 0) {
-
+    if (number %2 === 0){
         return "Even";
-
     } else {
-
-        return "Odd";
-
+        return "odd";
     }
+    
 
-}
-
-export default checkEvenOdd;
+};

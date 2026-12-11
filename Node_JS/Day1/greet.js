@@ -1,7 +1,4 @@
-function greet(name) {
+export const greet = (name) => {
 
-    return `Hello, ${name}!`;
-
-}
-
-export default greet;
+    return "Hello," + name + "!"
+};

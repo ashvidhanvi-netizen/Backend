@@ -1,11 +1,9 @@
-export function multiply(a, b) {
+export const multiply = (a,b) => {
+    
+    return a*b ;
+};
 
-    return a * b;
+export const subtract = (a,b) => {
 
-}
-
-export function subtract(a, b) {
-
-    return a - b;
-
-}
+    return a-b ;
+};
