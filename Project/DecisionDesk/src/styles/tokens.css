@@ -1,0 +1,74 @@
+/* ==========================================================================
+   DecisionDesk Design System — Multi-Shade Burgundy & Rose Theme
+   Layered wine, burgundy, claret, dusty rose, blush, and warm ivory shades.
+   ========================================================================== */
+
+:root {
+  /* Core Burgundy Palette (Rich Multi-Shade Hierarchy) */
+  --color-primary: #7b1e3a;        /* Classic Rich Burgundy */
+  --color-primary-hover: #64172e;  /* Deep Merlot */
+  --color-primary-soft: #9a2f50;   /* Warm Claret */
+  --color-deep: #4a0e22;           /* Imperial Wine */
+  --color-secondary: #8f2b49;      /* Garnet Rose */
+  --color-secondary-hover: #732039;
+  --color-accent: #c97b90;         /* Dusty Rose */
+  --color-accent-gold: #c99a8c;    /* Muted Rose Gold */
+  --color-bg: #fcf7f8;             /* Warm Blush Ivory */
+  --color-surface: #ffffff;        /* Pure White Card */
+  --color-surface-subtle: #f8eff2; /* Soft Rose Mist */
+  --color-sage: #f3e4e8;           /* Pale Blush Tint */
+  --color-sage-strong: #e6cdd4;    /* Muted Rose Tint */
+  --color-mint: #d4a1b0;           /* Soft Rose Accent */
+  --color-mint-soft: #faf0f3;      /* Delicate Pearl Rose */
+  --color-text: #2a1920;           /* Deep Espresso Plum */
+  --color-text-muted: #654b54;     /* Muted Plum Slate */
+  --color-text-subtle: #886d76;    /* Soft Mauve Gray */
+  --color-border: #ebdce0;         /* Rose Hairline */
+  --color-border-strong: #d9bec6;  /* Defined Rose Border */
+
+  /* Layered Burgundy Gradients for 3D Depth */
+  --grad-burgundy: linear-gradient(135deg, #4a0e22 0%, #7b1e3a 52%, #9a2f50 100%);
+  --grad-burgundy-soft: linear-gradient(145deg, #ffffff 0%, #faf0f3 58%, #f1dfe5 100%);
+  --grad-rose-surface: linear-gradient(160deg, #f8edf0 0%, #ecd6dc 100%);
+
+  /* Semantic Status Colors */
+  --color-success: #246f53;
+  --color-success-bg: #e8f6f0;
+  --color-warning: #8f5612;
+  --color-warning-bg: #fcf2e3;
+  --color-danger: #a51e34;
+  --color-danger-bg: #fdecef;
+  --color-info: #6d2642;
+  --color-info-bg: #f6e7ed;
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Radius */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+
+  /* 3D Multi-Layer Shadows — wine-tinted soft depth */
+  --shadow-xs: 0 1px 2px rgba(74, 14, 34, 0.05);
+  --shadow-sm: 0 6px 18px rgba(74, 14, 34, 0.07), 0 1px 3px rgba(123, 30, 58, 0.05);
+  --shadow-md: 0 14px 36px rgba(74, 14, 34, 0.1), 0 4px 10px rgba(123, 30, 58, 0.06);
+  --shadow-lg: 0 26px 64px rgba(74, 14, 34, 0.16), 0 8px 20px rgba(123, 30, 58, 0.08);
+  --shadow-3d: 0 20px 44px -12px rgba(74, 14, 34, 0.22), 0 6px 14px rgba(123, 30, 58, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --shadow-focus: 0 0 0 3px rgba(123, 30, 58, 0.2);
+
+  /* Layout */
+  --container-max: 1200px;
+  --sidebar-width: 260px;
+  --topbar-height: 68px;
+  --header-height: 76px;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 150ms var(--ease-out);
+  --transition-base: 260ms var(--ease-out);
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 56" fill="none">
+  <rect x="2" y="4" width="48" height="48" rx="12" fill="#09162E" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5" />
+  <path d="M15 17C15 15.3431 16.3431 14 18 14C19.6569 14 21 15.3431 21 17V39C21 40.6569 19.6569 42 18 42C16.3431 42 15 40.6569 15 39V17Z" fill="#F0F7FF" />
+  <path d="M31 17C31 15.3431 32.3431 14 34 14C35.6569 14 37 15.3431 37 17V39C37 40.6569 35.6569 42 34 42C32.3431 42 31 40.6569 31 39V17Z" fill="#38BDF8" />
+  <path d="M18 28C23 28 24.5 22 34 22" stroke="#BAE6FD" stroke-width="3.6" stroke-linecap="round" />
+  <circle cx="18" cy="17" r="2.5" fill="#0284C7" />
+  <circle cx="34" cy="22" r="3" fill="#E0F2FE" />
+  <text x="62" y="30" fill="#F0F7FF" font-family="Cormorant Garamond, Georgia, serif" font-size="24" font-weight="700">HireFlow</text>
+  <text x="63" y="44" fill="#7DD3FC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.03em">Smarter Hiring. Better Teams.</text>
+</svg>
