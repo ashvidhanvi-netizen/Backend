@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bgT" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ECE7FA" />
+      <stop offset="100%" stop-color="#F7F5FC" />
+    </linearGradient>
+    <linearGradient id="roofT" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#F6F1FC" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+    <linearGradient id="trainT" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6C43B5" />
+      <stop offset="100%" stop-color="#3B185F" />
+    </linearGradient>
+    <linearGradient id="glassT" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8DFFB" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.55" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgT)" />
+  <!-- Bright vaulted glass station arch roof -->
+  <path d="M-20 198 Q400 -42 820 198 V250 H-20 Z" fill="url(#roofT)" />
+  <path d="M-20 198 Q400 -42 820 198" stroke="#6C43B5" stroke-width="6" />
+  <path d="M40 202 Q400 -6 760 202" stroke="#BCA7E8" stroke-width="3" />
+  <path d="M120 208 Q400 32 680 208" stroke="#D8CCF3" stroke-width="2.5" />
+  <g stroke="#D9CDF4" stroke-width="2.5">
+    <line x1="200" y1="86" x2="200" y2="250" />
+    <line x1="400" y1="48" x2="400" y2="250" />
+    <line x1="600" y1="86" x2="600" y2="250" />
+  </g>
+  <!-- Sunlight rays -->
+  <polygon points="180,96 340,290 120,290" fill="#FFFFFF" opacity="0.45" />
+  <polygon points="480,92 670,290 430,290" fill="#FCEEF5" opacity="0.5" />
+  <!-- Glass panoramic elevator shaft -->
+  <g transform="translate(556, 138)">
+    <rect x="0" y="0" width="122" height="196" rx="14" fill="url(#glassT)" stroke="#6C43B5" stroke-width="3" />
+    <rect x="18" y="64" width="86" height="92" rx="10" fill="#FFFFFF" stroke="#BCA7E8" stroke-width="2.5" />
+    <line x1="61" y1="64" x2="61" y2="156" stroke="#D4C7F0" stroke-width="2" />
+    <rect x="36" y="18" width="50" height="22" rx="11" fill="#6C43B5" />
+    <circle cx="52" cy="29" r="3" fill="#FCEEF5" />
+    <path d="M62 29h14M71 24l5 5-5 5" stroke="#FCEEF5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- Floor level bar -->
+    <rect x="18" y="170" width="86" height="10" rx="5" fill="#E9A8C5" />
+  </g>
+  <!-- Sleek modern accessible transit train -->
+  <g transform="translate(58, 198)">
+    <rect x="0" y="12" width="430" height="92" rx="28" fill="#FFFFFF" stroke="#D2C4EF" stroke-width="2.5" />
+    <path d="M0 72 H430 V78 C430 92 418 104 402 104 H28 C12 104 0 92 0 78 Z" fill="url(#trainT)" />
+    <rect x="18" y="62" width="412" height="8" rx="4" fill="#E9A8C5" />
+    <!-- Wide train windows & level boarding doors -->
+    <rect x="32" y="28" width="66" height="30" rx="8" fill="#E6DCF7" />
+    <rect x="116" y="24" width="76" height="72" rx="8" fill="#F4EFFB" stroke="#6C43B5" stroke-width="2.5" />
+    <line x1="154" y1="24" x2="154" y2="96" stroke="#6C43B5" stroke-width="2" />
+    <rect x="210" y="28" width="78" height="30" rx="8" fill="#E6DCF7" />
+    <rect x="306" y="24" width="76" height="72" rx="8" fill="#F4EFFB" stroke="#6C43B5" stroke-width="2.5" />
+    <line x1="344" y1="24" x2="344" y2="96" stroke="#6C43B5" stroke-width="2" />
+    <!-- Headlight -->
+    <circle cx="408" cy="46" r="8" fill="#FCEEF5" stroke="#E9A8C5" stroke-width="2" />
+  </g>
+  <!-- Level step-free terrazzo platform concourse -->
+  <rect y="302" width="800" height="148" fill="#FFFFFF" />
+  <rect y="314" width="800" height="136" fill="#F5F1FC" />
+  <!-- Perspective floor tiles -->
+  <g stroke="#E3D9F7" stroke-width="1.5">
+    <line x1="0" y1="366" x2="800" y2="366" />
+    <line x1="0" y1="414" x2="800" y2="414" />
+    <line x1="160" y1="314" x2="40" y2="450" />
+    <line x1="320" y1="314" x2="260" y2="450" />
+    <line x1="480" y1="314" x2="540" y2="450" />
+    <line x1="640" y1="314" x2="760" y2="450" />
+  </g>
+  <!-- High-visibility tactile guidance strip -->
+  <rect x="0" y="328" width="800" height="14" fill="#F5CE7A" opacity="0.88" />
+  <path d="M18 335 H782" stroke="#D9A842" stroke-width="4" stroke-dasharray="6 14" stroke-linecap="round" />
+  <!-- Tactile perpendicular path to glass elevator -->
+  <polygon points="598,342 636,342 688,450 632,450" fill="#F5CE7A" opacity="0.82" />
+  <!-- Wide accessible fare gate icons -->
+  <g transform="translate(88, 354)">
+    <rect x="0" y="0" width="22" height="54" rx="6" fill="#3B185F" />
+    <rect x="92" y="0" width="22" height="54" rx="6" fill="#3B185F" />
+    <rect x="22" y="20" width="70" height="8" rx="4" fill="#E9A8C5" opacity="0.7" />
+    <circle cx="57" cy="10" r="6" fill="#6C43B5" opacity="0.2" />
+  </g>
+  <!-- Signboard silhouette -->
+  <g transform="translate(310, 102)">
+    <rect x="0" y="0" width="180" height="44" rx="12" fill="#3B185F" />
+    <circle cx="32" cy="22" r="10" fill="#E9A8C5" />
+    <rect x="54" y="14" width="102" height="6" rx="3" fill="#FFFFFF" opacity="0.9" />
+    <rect x="54" y="26" width="68" height="5" rx="2.5" fill="#BCA7E8" />
+    <line x1="90" y1="44" x2="90" y2="68" stroke="#6C43B5" stroke-width="3" />
+  </g>
+  <!-- Stylized traveler moving toward level boarding door -->
+  <g transform="translate(248, 318)">
+    <circle cx="24" cy="14" r="9" fill="#3B185F" />
+    <path d="M22 25 C28 24, 36 28, 38 38 L34 50 L48 54" stroke="#6C43B5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="24" cy="54" r="15" stroke="#3B185F" stroke-width="4" fill="#FFFFFF" />
+    <circle cx="24" cy="54" r="5" fill="#E9A8C5" />
+    <circle cx="48" cy="64" r="5.5" stroke="#3B185F" stroke-width="3" fill="#FFFFFF" />
+  </g>
+</svg>

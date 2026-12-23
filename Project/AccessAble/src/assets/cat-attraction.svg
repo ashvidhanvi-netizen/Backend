@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="skyA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ECE7F9" />
+      <stop offset="55%" stop-color="#FCEEF5" />
+      <stop offset="100%" stop-color="#FFF9FC" />
+    </linearGradient>
+    <linearGradient id="waterA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#BCA7E8" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#9B82D4" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#E9A8C5" stop-opacity="0.35" />
+    </linearGradient>
+    <linearGradient id="pavilionA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F1ECFA" />
+    </linearGradient>
+    <linearGradient id="accentA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6C43B5" />
+      <stop offset="100%" stop-color="#9B6EDB" />
+    </linearGradient>
+    <linearGradient id="sunA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE6F0" />
+      <stop offset="100%" stop-color="#E9A8C5" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#skyA)" />
+  <circle cx="620" cy="112" r="54" fill="url(#sunA)" opacity="0.8" />
+  <circle cx="620" cy="112" r="78" fill="#E9A8C5" opacity="0.16" />
+  <!-- Soft clouds -->
+  <path d="M92 98c0-14 14-24 30-21 7-15 28-21 44-12 16-4 32 7 34 22 10 3 16 12 16 21H92Z" fill="#FFFFFF" opacity="0.85" />
+  <path d="M450 76c0-10 11-18 23-16 6-11 22-15 34-8 12-3 24 5 26 16 8 2 12 8 12 15h-95Z" fill="#FFFFFF" opacity="0.72" />
+  <!-- Distant skyline hills -->
+  <path d="M0 245 Q130 198 280 228 T580 210 T800 226 V280 H0 Z" fill="#D9CCF2" opacity="0.65" />
+  <path d="M0 262 Q180 225 360 250 T800 238 V292 H0 Z" fill="#C7B6EB" opacity="0.5" />
+  <!-- Waterfront -->
+  <rect y="274" width="800" height="72" fill="url(#waterA)" />
+  <path d="M40 296 h120 M240 310 h180 M520 294 h150 M110 326 h90 M600 322 h110" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round" />
+  <!-- Accessible modern museum pavilion -->
+  <g>
+    <path d="M128 274 L148 182 Q280 144 438 182 L462 274 Z" fill="url(#pavilionA)" stroke="#D4C7F0" stroke-width="2" />
+    <path d="M114 186 Q282 134 472 186" stroke="#6C43B5" stroke-width="10" stroke-linecap="round" />
+    <path d="M174 274 V196 M236 274 V184 M300 274 V180 M364 274 V185 M418 274 V197" stroke="#BCA7E8" stroke-width="3" />
+    <!-- Wide glass museum windows -->
+    <rect x="184" y="198" width="44" height="76" rx="4" fill="#E3D9F7" opacity="0.85" />
+    <rect x="246" y="190" width="46" height="84" rx="4" fill="#D8CCF3" opacity="0.85" />
+    <rect x="310" y="190" width="46" height="84" rx="4" fill="#E3D9F7" opacity="0.85" />
+    <rect x="374" y="198" width="38" height="76" rx="4" fill="#D8CCF3" opacity="0.85" />
+    <!-- Entrance canopy -->
+    <rect x="242" y="238" width="118" height="8" rx="4" fill="#E9A8C5" />
+    <rect x="264" y="246" width="74" height="28" rx="3" fill="#FFFFFF" stroke="#6C43B5" stroke-width="2" />
+    <line x1="301" y1="246" x2="301" y2="274" stroke="#6C43B5" stroke-width="1.5" />
+  </g>
+  <!-- Sweeping accessible promenade & ramp -->
+  <path d="M0 342 L800 326 V450 H0 Z" fill="#FFFFFF" />
+  <path d="M0 356 L800 338 V450 H0 Z" fill="#F4EFFB" />
+  <path d="M84 396 C230 352, 410 342, 760 356 L760 384 C420 374, 240 382, 120 426 Z" fill="#E6DCF7" />
+  <!-- Tactile paving strip -->
+  <path d="M120 412 C255 376, 430 364, 760 374" stroke="#E9A8C5" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round" />
+  <!-- Glass railing with violet posts -->
+  <path d="M0 318 L800 302" stroke="#6C43B5" stroke-width="3" stroke-opacity="0.7" />
+  <path d="M0 340 L800 324" stroke="#BCA7E8" stroke-width="2" />
+  <g stroke="#6C43B5" stroke-width="2.5" stroke-opacity="0.65">
+    <line x1="80" y1="316" x2="80" y2="340" /><line x1="180" y1="314" x2="180" y2="338" />
+    <line x1="280" y1="312" x2="280" y2="336" /><line x1="380" y1="310" x2="380" y2="334" />
+    <line x1="480" y1="308" x2="480" y2="332" /><line x1="580" y1="306" x2="580" y2="330" />
+    <line x1="680" y1="304" x2="680" y2="328" />
+  </g>
+  <!-- Sculptural trees & planters -->
+  <g>
+    <circle cx="88" cy="244" r="34" fill="#BCA7E8" opacity="0.7" />
+    <circle cx="110" cy="232" r="24" fill="#E9A8C5" opacity="0.6" />
+    <rect x="94" y="258" width="6" height="44" rx="3" fill="#6C43B5" opacity="0.65" />
+    <circle cx="678" cy="242" r="38" fill="#B29BE3" opacity="0.72" />
+    <circle cx="708" cy="228" r="28" fill="#E9A8C5" opacity="0.58" />
+    <rect x="684" y="258" width="7" height="46" rx="3" fill="#6C43B5" opacity="0.65" />
+  </g>
+  <!-- Stylized visitor using wheelchair enjoying promenade -->
+  <g transform="translate(362, 304)">
+    <circle cx="24" cy="14" r="9" fill="#3B185F" />
+    <path d="M22 26 C26 24, 34 26, 36 36 L34 49 L48 53" stroke="#6C43B5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M26 32 L38 40" stroke="#E9A8C5" stroke-width="4.5" stroke-linecap="round" />
+    <circle cx="24" cy="54" r="15" stroke="#3B185F" stroke-width="4" fill="#FFFFFF" />
+    <circle cx="24" cy="54" r="5" fill="#E9A8C5" />
+    <circle cx="48" cy="64" r="5.5" stroke="#3B185F" stroke-width="3" fill="#FFFFFF" />
+  </g>
+  <!-- Companion walking -->
+  <g transform="translate(432, 294)">
+    <circle cx="14" cy="13" r="8.5" fill="#6C43B5" />
+    <path d="M14 24 C10 38, 12 46, 10 56" stroke="#E9A8C5" stroke-width="11" stroke-linecap="round" />
+    <path d="M10 56 L6 78 M16 56 L22 78" stroke="#3B185F" stroke-width="5" stroke-linecap="round" />
+  </g>
+  <!-- Architectural viewing bench -->
+  <g transform="translate(558, 336)">
+    <rect x="0" y="0" width="90" height="10" rx="5" fill="#6C43B5" />
+    <rect x="0" y="14" width="90" height="8" rx="4" fill="#BCA7E8" />
+    <rect x="10" y="22" width="6" height="16" rx="2" fill="#3B185F" />
+    <rect x="74" y="22" width="6" height="16" rx="2" fill="#3B185F" />
+  </g>
+  <!-- Gentle foreground foliage -->
+  <ellipse cx="38" cy="436" rx="68" ry="26" fill="#E9A8C5" opacity="0.35" />
+  <ellipse cx="766" cy="438" rx="76" ry="30" fill="#BCA7E8" opacity="0.35" />
+</svg>

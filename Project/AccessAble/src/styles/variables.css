@@ -1,0 +1,83 @@
+/* AccessAble Design System Tokens
+ * Lavender, Pink & Royal Violet — Predominantly light, WCAG-conscious contrast
+ */
+
+:root {
+  /* Core Palette (exact project requirements) */
+  --color-primary: #6c43b5;
+  --color-primary-hover: #5a349e;
+  --color-primary-deep: #3b185f;
+  --color-lavender: #bca7e8;
+  --color-lavender-soft: #ede7fa;
+  --color-lavender-tint: #f3effc;
+  --color-pink: #e9a8c5;
+  --color-pink-deep: #b85784;
+  --color-pink-pale: #fceef5;
+  --color-bg: #f7f5fc;
+  --color-surface: #ffffff;
+  --color-surface-alt: #fbfaff;
+  --color-text: #252238;
+  --color-text-muted: #5a5570;
+  --color-text-subtle: #6e6884;
+  --color-border: #e5def4;
+  --color-border-strong: #d0c3ec;
+
+  /* Status tokens (high contrast on light backgrounds) */
+  --status-available-bg: #ebf9f2;
+  --status-available-text: #146c43;
+  --status-available-border: #bde8d2;
+
+  --status-partial-bg: #fff5e5;
+  --status-partial-text: #8f5300;
+  --status-partial-border: #f7d9a3;
+
+  --status-needed-bg: #fceef5;
+  --status-needed-text: #9b3564;
+  --status-needed-border: #f2c4da;
+
+  --status-unknown-bg: #f1eff6;
+  --status-unknown-text: #555068;
+  --status-unknown-border: #dbd5e8;
+
+  /* Feedback */
+  --color-error-bg: #fef1f3;
+  --color-error-text: #a51d3d;
+  --color-error-border: #f8c6d1;
+  --color-success-bg: #ebf9f2;
+  --color-success-text: #146c43;
+  --color-success-border: #bde8d2;
+  --color-warning-bg: #fff6e6;
+  --color-warning-text: #8d5400;
+
+  /* Gradients */
+  --grad-brand: linear-gradient(135deg, #6c43b5 0%, #3b185f 100%);
+  --grad-soft: linear-gradient(135deg, #f3effc 0%, #fceef5 100%);
+  --grad-hero: linear-gradient(125deg, #f5f0fd 0%, #ffffff 48%, #fceef5 100%);
+  --grad-accent: linear-gradient(135deg, #6c43b5 0%, #9664d6 60%, #e9a8c5 100%);
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: 1240px;
+  --nav-height: 74px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  /* Soft Shadows & subtle 3D elevation */
+  --shadow-xs: 0 2px 8px rgba(59, 24, 95, 0.05);
+  --shadow-sm: 0 6px 18px rgba(59, 24, 95, 0.07);
+  --shadow-md: 0 12px 32px rgba(59, 24, 95, 0.09);
+  --shadow-lg: 0 20px 48px rgba(59, 24, 95, 0.13);
+  --shadow-btn: 0 8px 20px rgba(108, 67, 181, 0.28);
+  --shadow-btn-hover: 0 12px 26px rgba(108, 67, 181, 0.36);
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 160ms var(--ease);
+  --t-med: 260ms var(--ease);
+}
